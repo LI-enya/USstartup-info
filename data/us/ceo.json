@@ -1,5 +1,45 @@
 [
   {
+    "id": "us-ceo-c9b8316c",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-11-28",
+    "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-b3ff1e1a",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Community Wisdom 307",
+    "tags": [],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-11-28",
+    "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "source_name": "Lenny's Podcast"
+  },
+  {
     "id": "us-ceo-45cb540b",
     "type": "article",
     "title_zh": "",
@@ -210,48 +250,6 @@
     "market_en": "North America",
     "date": "2026-11-18",
     "source_url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-bb2107fc",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "With a team of just seven, Unsiloed AI plans to compete with tech giants and specialized startups in the crowded AI document-processing market.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-18",
-    "source_url": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-93c1d3bc",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future  deals in doubt",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by Jensen Huang’s aggressive dealmaking and rising valuations of its existing portfolio companies.",
-    "tags": [
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-18",
-    "source_url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
     "source_name": "TechCrunch"
   },
   {
