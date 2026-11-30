@@ -1,5 +1,47 @@
 [
   {
+    "id": "us-ceo-b85d6605",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-11-30",
+    "source_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-7af08e6d",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "tags": [
+      "funding"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-11-29",
+    "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "source_name": "TechCrunch"
+  },
+  {
     "id": "us-ceo-c9b8316c",
     "type": "article",
     "title_zh": "",
@@ -206,50 +248,6 @@
     "market_en": "North America",
     "date": "2026-11-20",
     "source_url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-f1056cc4",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers.",
-    "tags": [
-      "AI",
-      "e-commerce",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-19",
-    "source_url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-0c227f59",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Founded in February, Humyn Labs competes with startups such as Mecka AI and XDOF, with about 90% of its revenue coming from the U.S.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-18",
-    "source_url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
     "source_name": "TechCrunch"
   },
   {
