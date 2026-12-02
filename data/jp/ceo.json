@@ -1,5 +1,31 @@
 [
   {
+    "id": "jp-ceo-204c6cc1",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "日本",
+    "market_en": "Japan",
+    "date": "2026-12-02",
+    "source_url": "https://www.fastgrow.jp/articles/entaar-saito-02",
+    "source_name": "FastGrow",
+    "title_ja": "「目の前の一人を救えなかった」。元消防官が、IT流通の会社を創業した理由──Entaar代表・齋藤大和に聞く",
+    "speaker_ja": "",
+    "company_ja": "",
+    "desc_ja": "大学を中退して消防官になり、IT商社、メドレー、アスエネを経て、2024年5月に株式会社Entaarを共同創業した齋藤大和氏。同社は「新しいテクノロジーを社会へ届ける流通をつくる」AI時代の流通企業として、大企業のIT企画から調達までを支え、支援企業は1300社にのぼる（2026年10月時点）。\n\nただ、齋藤氏にとって、ITの会社をつくること自体は最終目的ではない。なぜこの会社をつくったのか、何を変えたいのか、その先にどんな社会を見ているのか。原体験から現在地まで、齋藤氏本人の言葉で聞いた。",
+    "market_ja": "日本"
+  },
+  {
     "id": "jp-ceo-274903ff",
     "type": "article",
     "title_zh": "",
@@ -314,30 +340,6 @@
     "speaker_ja": "",
     "company_ja": "",
     "desc_ja": "FastGrowが実施した特別アンケートでは、シード〜シリーズAの140社のうち51.8%がCOOを、66.0%が「将来の幹部候補」を募集していた。\n\nだが、同じ肩書を掲げていても、実際に委ねられる経営課題や意思決定の範囲は会社ごとにまったく異なる。本連載「事業開発のその先へ──アーリー期スタートアップ140選」では、アンケートに回答した企業を一社ずつ取り上げ、その会社がいま抱える経営課題と、そこに参画する人材がどこまでの意思決定を担うのかを具体的に見ていく。今回紹介するのは、株式会社バクだ。",
-    "market_ja": "日本"
-  },
-  {
-    "id": "jp-ceo-5bf5a7ea",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "",
-    "tags": [],
-    "market_zh": "日本",
-    "market_en": "Japan",
-    "date": "2026-11-13",
-    "source_url": "https://www.fastgrow.jp/articles/early-phase-startups-yondemy",
-    "source_name": "FastGrow",
-    "title_ja": "習い事の新カテゴリーとして、「読書」を定義する──月25.6冊、読書嫌いの子を変えるYondemy",
-    "speaker_ja": "",
-    "company_ja": "",
-    "desc_ja": "FastGrowが実施した特別アンケートでは、シード〜シリーズAの140社のうち51.8%がCOOを、66.0%が「将来の幹部候補」を募集していた。\n\nだが、同じ肩書を掲げていても、実際に委ねられる経営課題や意思決定の範囲は会社ごとにまったく異なる。本連載「事業開発のその先へ──アーリー期スタートアップ140選」では、アンケートに回答した企業を一社ずつ取り上げ、その会社がいま抱える経営課題と、そこに参画する人材がどこまでの意思決定を担うのかを具体的に見ていく。今回紹介するのは、株式会社Yondemyだ。",
     "market_ja": "日本"
   },
   {

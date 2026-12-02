@@ -1,5 +1,27 @@
 [
   {
+    "id": "us-ceo-efb9f7b2",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "AI data startup Eon raises $250M at $7B valuation",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+    "tags": [
+      "AI",
+      "funding"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-01",
+    "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "source_name": "TechCrunch"
+  },
+  {
     "id": "us-ceo-dcadb5c1",
     "type": "article",
     "title_zh": "",
@@ -228,29 +250,6 @@
     "date": "2026-11-25",
     "source_url": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer/",
     "source_name": "Y Combinator"
-  },
-  {
-    "id": "us-ceo-3b93a86a",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-    "tags": [
-      "AI",
-      "funding",
-      "IPO"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-24",
-    "source_url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-    "source_name": "TechCrunch"
   },
   {
     "id": "us-ceo-005",
