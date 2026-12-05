@@ -1,5 +1,69 @@
 [
   {
+    "id": "us-ceo-f446bb62",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "T. Rowe Price raises $880M for late-stage startups",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "tags": [
+      "AI",
+      "funding"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-04",
+    "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-78b07937",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-04",
+    "source_url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-43b7d76d",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-04",
+    "source_url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "source_name": "TechCrunch"
+  },
+  {
     "id": "us-ceo-eb8ca6c3",
     "type": "article",
     "title_zh": "",
@@ -193,70 +257,6 @@
     "date": "2026-12-01",
     "source_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
     "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-a1ff69e3",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "tags": [
-      "AI",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-30",
-    "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-6cf8416c",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "This startup uses AI to predict building and bridge collapses from space",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-30",
-    "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-167116fe",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-11-30",
-    "source_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-    "source_name": "Lenny's Podcast"
   },
   {
     "id": "us-ceo-005",
