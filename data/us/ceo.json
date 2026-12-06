@@ -1,5 +1,27 @@
 [
   {
+    "id": "us-ceo-a2e12031",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Community Wisdom 308",
+    "tags": [
+      "AI",
+      "fintech"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-05",
+    "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "source_name": "Lenny's Podcast"
+  },
+  {
     "id": "us-ceo-f446bb62",
     "type": "article",
     "title_zh": "",
@@ -235,27 +257,6 @@
     "market_en": "North America",
     "date": "2026-12-01",
     "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-bc65bc97",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Pure raises $13 million to build a modern market for precious metals",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-01",
-    "source_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
     "source_name": "TechCrunch"
   },
   {
