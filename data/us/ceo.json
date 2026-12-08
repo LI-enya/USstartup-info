@@ -1,5 +1,26 @@
 [
   {
+    "id": "us-ceo-09f59ac3",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-07",
+    "source_url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+    "source_name": "Lenny's Podcast"
+  },
+  {
     "id": "us-ceo-60516cd6",
     "type": "article",
     "title_zh": "",
@@ -234,27 +255,6 @@
     "market_en": "North America",
     "date": "2026-12-03",
     "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-eaeba567",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-02",
-    "source_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
     "source_name": "TechCrunch"
   },
   {
