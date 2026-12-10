@@ -1,5 +1,112 @@
 [
   {
+    "id": "us-ceo-2af0d4f3",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-09",
+    "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-24222a08",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+    "tags": [
+      "AI",
+      "funding"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-09",
+    "source_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-a7447f74",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-09",
+    "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-9ddfaf27",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+    "tags": [
+      "AI",
+      "funding"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-09",
+    "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-cef696fd",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "speaker": "Nick Mayhew",
+    "speaker_zh": "Nick Mayhew",
+    "speaker_en": "Nick Mayhew",
+    "company": "CTO, Metaview",
+    "company_zh": "CTO, Metaview",
+    "desc_zh": "",
+    "desc_en": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-09",
+    "source_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "source_name": "Lenny's Podcast"
+  },
+  {
     "id": "us-ceo-b0666ac3",
     "type": "article",
     "title_zh": "",
@@ -143,114 +250,6 @@
     "market_en": "North America",
     "date": "2026-12-06",
     "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-a2e12031",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Community Wisdom 308",
-    "tags": [
-      "AI",
-      "fintech"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-05",
-    "source_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-    "source_name": "Lenny's Podcast"
-  },
-  {
-    "id": "us-ceo-f446bb62",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "T. Rowe Price raises $880M for late-stage startups",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-    "tags": [
-      "AI",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-04",
-    "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-78b07937",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-04",
-    "source_url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-43b7d76d",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-04",
-    "source_url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-eb8ca6c3",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-    "tags": [
-      "AI",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-03",
-    "source_url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
     "source_name": "TechCrunch"
   },
   {
