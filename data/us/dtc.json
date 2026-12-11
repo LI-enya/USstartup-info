@@ -1,5 +1,53 @@
 [
   {
+    "id": "us-dtc-0adb06bf",
+    "name": "Lovesac ignites turnaround",
+    "name_zh": "",
+    "name_en": "Lovesac ignites turnaround",
+    "tagline_zh": "",
+    "tagline_en": "Lovesac ignites turnaround plan aiming to restore competitiv",
+    "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/",
+    "desc_zh": "",
+    "desc_en": "The DTC brand’s Q3 earnings missed expectations as demand softened and transportation costs hit results.",
+    "category_zh": "DTC品牌",
+    "category_en": "DTC Brand",
+    "market_zh": "美国",
+    "market_en": "United States",
+    "tags": [
+      "AI",
+      "DTC"
+    ],
+    "founded": "",
+    "funding": "",
+    "source_url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/",
+    "source_name": "Retail Dive",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "us-dtc-dcadfb87",
+    "name": "Costco’s slowing membership",
+    "name_zh": "",
+    "name_en": "Costco’s slowing membership",
+    "tagline_zh": "",
+    "tagline_en": "Costco’s slowing membership growth puts a damper on earnings",
+    "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "desc_zh": "",
+    "desc_en": "The wholesale retailer’s operating margin dipped to 3.85% in the first quarter ending Nov. 22, down from 3.99% in the prior quarter. Analysts say decelerating membership growth could be contributing to the lower operating margin; Costco posted membership fee income growth of about 6.1% year over yea",
+    "category_zh": "DTC品牌",
+    "category_en": "DTC Brand",
+    "market_zh": "美国",
+    "market_en": "United States",
+    "tags": [
+      "AI",
+      "e-commerce"
+    ],
+    "founded": "",
+    "funding": "",
+    "source_url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "source_name": "Modern Retail",
+    "date": "2026-12-10"
+  },
+  {
     "id": "us-dtc-963ffc8b",
     "name": "rise of AI",
     "name_zh": "",
@@ -236,54 +284,6 @@
     "source_url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
     "source_name": "Retail Dive",
     "date": "2026-12-04"
-  },
-  {
-    "id": "us-dtc-5454f90b",
-    "name": "Modern Retail+ Research:",
-    "name_zh": "",
-    "name_en": "Modern Retail+ Research:",
-    "tagline_zh": "",
-    "tagline_en": "Modern Retail+ Research: A-Frame Brands, Ritual and other br",
-    "url": "https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-    "desc_zh": "",
-    "desc_en": "With the holiday shopping season well underway, brands are most focused on acquiring new customers this year. They’re also eager to turn those seasonal shoppers into repeat buyers.",
-    "category_zh": "DTC品牌",
-    "category_en": "DTC Brand",
-    "market_zh": "美国",
-    "market_en": "United States",
-    "tags": [
-      "AI",
-      "e-commerce"
-    ],
-    "founded": "",
-    "funding": "",
-    "source_url": "https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-    "source_name": "Modern Retail",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "us-dtc-6975cfba",
-    "name": "Big-Box Briefing: Walmart’s",
-    "name_zh": "",
-    "name_en": "Big-Box Briefing: Walmart’s",
-    "tagline_zh": "",
-    "tagline_en": "Big-Box Briefing: Walmart’s Shop to Light may hinder discove",
-    "url": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-    "desc_zh": "",
-    "desc_en": "Big-box retailers are, well, big. To make its aisles a little more navigable, Walmart officially debuted light-up labels in October that illuminate a shopper's desired product on the shelf. As efficient as the feature is, analysts agree it could hamper discovery.",
-    "category_zh": "DTC品牌",
-    "category_en": "DTC Brand",
-    "market_zh": "美国",
-    "market_en": "United States",
-    "tags": [
-      "AI",
-      "e-commerce"
-    ],
-    "founded": "",
-    "funding": "",
-    "source_url": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-    "source_name": "Modern Retail",
-    "date": "2026-12-03"
   },
   {
     "id": "us-dtc-005",
