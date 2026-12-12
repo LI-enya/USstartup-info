@@ -1,5 +1,26 @@
 [
   {
+    "id": "us-ceo-ae0fbfe2",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-11",
+    "source_url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+    "source_name": "TechCrunch"
+  },
+  {
     "id": "us-ceo-561534c7",
     "type": "article",
     "title_zh": "",
@@ -230,27 +251,6 @@
     "date": "2026-12-08",
     "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
     "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-09f59ac3",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-07",
-    "source_url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-    "source_name": "Lenny's Podcast"
   },
   {
     "id": "us-ceo-005",
