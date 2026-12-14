@@ -1,5 +1,26 @@
 [
   {
+    "id": "us-ceo-56825b8b",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "A grounding conversation on what AI is not changing | Jeff Patton",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-13",
+    "source_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+    "source_name": "Lenny's Podcast"
+  },
+  {
     "id": "us-ceo-ae0fbfe2",
     "type": "article",
     "title_zh": "",
@@ -228,28 +249,6 @@
     "market_en": "North America",
     "date": "2026-12-08",
     "source_url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-1925861c",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-    "tags": [
-      "AI",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-08",
-    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
     "source_name": "TechCrunch"
   },
   {
