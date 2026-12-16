@@ -1,5 +1,29 @@
 [
   {
+    "id": "jp-ceo-73bbb759",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "",
+    "tags": [],
+    "market_zh": "日本",
+    "market_en": "Japan",
+    "date": "2026-12-16",
+    "source_url": "https://www.fastgrow.jp/articles/entaar-kano-kayamori-koizumi",
+    "source_name": "FastGrow",
+    "title_ja": "欲求を燃料に、弱さを伸びしろに──Entaarに見る、個の力を束ね産業を変えにいく「集団的アントレプレナーシップ」",
+    "speaker_ja": "",
+    "company_ja": "",
+    "desc_ja": "「組織で働く以上、自分の欲しいものは二の次になる」──。多くのビジネスパーソンが、どこかでそう割り切っているのではないか。だが、その真逆を地で行く会社がある。メンバーは一人ひとり、自分が本当に欲しいものに正直なまま働いている。そのうえで、プロとして誰も基準を下げず、互いを引き上げ合う。エンタープライズITを入り口に、新たな事業を生み出し続ける事業家集団、Entaarだ。\n\nFastGrowではこれまで、Entaarが何を変えようとしているのかを探る連載をお届けしてきた。連載初回で代表の齋藤大和氏は、起業家精神のある人は、一人で起業するより、集団で挑んだほうが事業を速く大きくできると言い切ってい",
+    "market_ja": "日本"
+  },
+  {
     "id": "jp-ceo-d4b1dffa",
     "type": "article",
     "title_zh": "",
@@ -307,33 +331,6 @@
     "speaker_ja": "",
     "company_ja": "",
     "desc_ja": "株式会社ChillStack（以下、ChillStack）は、サイバーセキュリティと独自の特化型AI（異常検知）という技術を起点に生まれた会社だ。同じ技術の土台から、企業の不正やミスを見つけ出す「Stena」、AIそのものを攻撃から守る「AIセーフティ」、そして国の安全保障に関わる研究開発という、3つの事業を育てている。3つの事業は、相手も、売り方も、成果が出るまでにかかる時間も、まるで違う。\n\n研究から生まれた技術を、社会で使えるものにしていく。ChillStackはそれを一歩ずつ進めている会社だと、FastGrow編集部は見ている。理由は3つある。届けたいという動機が市場より先にあること。",
-    "market_ja": "日本"
-  },
-  {
-    "id": "jp-ceo-a4e6498f",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "",
-    "tags": [
-      "AI",
-      "SaaS"
-    ],
-    "market_zh": "日本",
-    "market_en": "Japan",
-    "date": "2026-11-24",
-    "source_url": "https://www.fastgrow.jp/articles/allstarsaasfund-minato-globalbrains-hayashi",
-    "source_name": "FastGrow",
-    "title_ja": "社員10人で、日本を代表する企業の経営の中枢へ──出資した2人が見た、VARIETAS木下隆太朗の「答え方」と、AIネイティブな経営",
-    "speaker_ja": "",
-    "company_ja": "",
-    "desc_ja": "この構想を、社員10名で進めている。その進め方を、外から見てきた人はどう見ているのか。1本目の最後に、そう書いた。株式会社VARIETAS（以下、VARIETAS）に出資する投資家は、何を見てこの会社に賭けたのか。話を聞いたのは、ALL STAR SAAS FUNDの湊雅之氏と、グローバル・ブレインの林昇平氏だ。\n\n2人が賭けたのは、代表の木下隆太朗氏と、そのチームだった。AI面接という市場が大きく広がるかどうかは、出資を決めた時点でもまだ見えていなかった。それでも2人はどちらも単独でリードすることを考えたうえで、2社の共同リードでシリーズAを組成する道を選んだ。\n\n2人がとくに目を留めたのは",
     "market_ja": "日本"
   },
   {

@@ -1,5 +1,48 @@
 [
   {
+    "id": "us-ceo-f62c5934",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-16",
+    "source_url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-e66a24eb",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "tags": [
+      "AI",
+      "funding"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-15",
+    "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source_name": "TechCrunch"
+  },
+  {
     "id": "us-ceo-019235f3",
     "type": "article",
     "title_zh": "",
@@ -170,6 +213,27 @@
     "source_name": "TechCrunch"
   },
   {
+    "id": "us-ceo-5f48d412",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Watch now (39 mins) | 🎙️ Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-09",
+    "source_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "source_name": "Lenny's Podcast"
+  },
+  {
     "id": "us-ceo-2af0d4f3",
     "type": "article",
     "title_zh": "",
@@ -188,71 +252,6 @@
     "market_en": "North America",
     "date": "2026-12-09",
     "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-24222a08",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
-    "tags": [
-      "AI",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-09",
-    "source_url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-a7447f74",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-09",
-    "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-9ddfaf27",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-    "tags": [
-      "AI",
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-09",
-    "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
     "source_name": "TechCrunch"
   },
   {
