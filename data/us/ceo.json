@@ -1,5 +1,66 @@
 [
   {
+    "id": "us-ceo-cc22d295",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "How Higgsfield built a fast-growing business around AI video",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-17",
+    "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source_name": "TechCrunch"
+  },
+  {
+    "id": "us-ceo-150170f8",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "Announcing YC Top Companies 2026",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+    "tags": [],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-16",
+    "source_url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+    "source_name": "Y Combinator"
+  },
+  {
+    "id": "us-ceo-087c20b0",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+    "tags": [
+      "AI"
+    ],
+    "market_zh": "北美",
+    "market_en": "North America",
+    "date": "2026-12-16",
+    "source_url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+    "source_name": "TechCrunch"
+  },
+  {
     "id": "us-ceo-f62c5934",
     "type": "article",
     "title_zh": "",
@@ -189,69 +250,6 @@
     "market_en": "North America",
     "date": "2026-12-10",
     "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-8265a6c7",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
-    "tags": [
-      "funding"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-10",
-    "source_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-    "source_name": "TechCrunch"
-  },
-  {
-    "id": "us-ceo-5f48d412",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "Watch now (39 mins) | 🎙️ Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-09",
-    "source_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-    "source_name": "Lenny's Podcast"
-  },
-  {
-    "id": "us-ceo-2af0d4f3",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "北美",
-    "market_en": "North America",
-    "date": "2026-12-09",
-    "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
     "source_name": "TechCrunch"
   },
   {

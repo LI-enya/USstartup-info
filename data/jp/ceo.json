@@ -1,5 +1,31 @@
 [
   {
+    "id": "jp-ceo-e2edcc26",
+    "type": "article",
+    "title_zh": "",
+    "title_en": "",
+    "speaker": "",
+    "speaker_zh": "",
+    "speaker_en": "",
+    "company": "",
+    "company_zh": "",
+    "desc_zh": "",
+    "desc_en": "",
+    "tags": [
+      "funding"
+    ],
+    "market_zh": "日本",
+    "market_en": "Japan",
+    "date": "2026-12-17",
+    "source_url": "https://www.fastgrow.jp/articles/finance-sideview-wellness-02",
+    "source_name": "FastGrow",
+    "title_ja": "会員1,300名、検査データは約5.3倍に。医師が伴走する予防医療を広げるウェルネス、シリーズBで約8.5億円を調達",
+    "speaker_ja": "",
+    "company_ja": "",
+    "desc_ja": "重要なのは、調達額の大きさ？バリュエーション？ラウンド？いやいや、スタートアップの資金調達とは、もっと奥深く、緻密で複雑なものである。\n\nFastGrow編集部では、調達リリースを見るたび、その裏側について思いを巡らせ、その後のビジョンについて予測や仮説立てをしてきた。そのために知りたい情報を、ぜひ外部向けにも記事としてまとめてみよう──そんな想いで始まったこの連載。\n\n今回は、2026年12月にシリーズBで約8.5億円の資金調達を発表した株式会社ウェルネスについて、その「横顔」をまとめる。同社を本連載で取り上げるのは、2024年4月のシリーズAに続いて2回目となる。",
+    "market_ja": "日本"
+  },
+  {
     "id": "jp-ceo-73bbb759",
     "type": "article",
     "title_zh": "",
@@ -305,32 +331,6 @@
     "speaker_ja": "",
     "company_ja": "",
     "desc_ja": "グローバルで兆円規模の売上を持つ、とある大手メーカーの日本法人会議室。マッキンゼー出身の中村友哉が報告を終えた数日後、その報告資料は本人の知らないところで海を渡っていた。\n\n報告会に出席していたグローバルの役員が中村の報告資料を翻訳し、一部のグローバルメンバーに向けて発信したのだ。数日後、グローバルの社長と複数の現地法人から、「これは何をやっているのか」という問い合わせが届いた。そして、この取り組みは同顧客内で今期からグローバル全社向け発信として始まった、AI活用に関する事例紹介第1号に選ばれることになる。\n\nマッキンゼーに7年間在籍し、アソシエイトパートナーまで務めた中村が所属するのは、株式",
-    "market_ja": "日本"
-  },
-  {
-    "id": "jp-ceo-45188d2f",
-    "type": "article",
-    "title_zh": "",
-    "title_en": "",
-    "speaker": "",
-    "speaker_zh": "",
-    "speaker_en": "",
-    "company": "",
-    "company_zh": "",
-    "desc_zh": "",
-    "desc_en": "",
-    "tags": [
-      "AI"
-    ],
-    "market_zh": "日本",
-    "market_en": "Japan",
-    "date": "2026-11-25",
-    "source_url": "https://www.fastgrow.jp/articles/chillstack-ito-nakamichi",
-    "source_name": "FastGrow",
-    "title_ja": "「真似できない」は、褒め言葉──ChillStackのCEOとCOOが、互いに背中を預け合う理由と、目指す未来",
-    "speaker_ja": "",
-    "company_ja": "",
-    "desc_ja": "株式会社ChillStack（以下、ChillStack）は、サイバーセキュリティと独自の特化型AI（異常検知）という技術を起点に生まれた会社だ。同じ技術の土台から、企業の不正やミスを見つけ出す「Stena」、AIそのものを攻撃から守る「AIセーフティ」、そして国の安全保障に関わる研究開発という、3つの事業を育てている。3つの事業は、相手も、売り方も、成果が出るまでにかかる時間も、まるで違う。\n\n研究から生まれた技術を、社会で使えるものにしていく。ChillStackはそれを一歩ずつ進めている会社だと、FastGrow編集部は見ている。理由は3つある。届けたいという動機が市場より先にあること。",
     "market_ja": "日本"
   },
   {
